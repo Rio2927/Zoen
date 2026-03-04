@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#14b8a6"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#g)"/>
+  <path d="M130 380 C220 330, 310 335, 380 360 C450 385, 560 380, 650 345 L690 365 C645 430, 530 470, 370 470 L170 470 C145 440, 132 410, 130 380 Z" fill="#0b1220" opacity="0.9"/>
+  <path d="M220 380 C300 345, 380 350, 450 375" stroke="#5eead4" stroke-width="8" fill="none"/>
+  <text x="50" y="70" font-family="Arial, Helvetica, sans-serif" font-size="28" fill="#e2e8f0">Mock Footwear</text>
+</svg>

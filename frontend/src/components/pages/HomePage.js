@@ -40,7 +40,7 @@ const HomePage = () => {
           <div className="max-w-6xl mx-auto h-full px-4 sm:px-6 flex items-center">
             <div className="relative text-white max-w-xl slide-up">
               <h1 className="text-2xl sm:text-4xl md:text-5xl font-semibold leading-tight">
-                Discover products that fit your life
+                Discover.. products that fit your life
               </h1>
               <p className="mt-3 sm:mt-4 text-sm sm:text-base text-slate-200">
                 Curated collections, fast delivery, and premium support.
